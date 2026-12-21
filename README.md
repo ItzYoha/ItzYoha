@@ -1,4 +1,4 @@
-# Hi, I'm M Yoharudran Atsilia (Yoha)
+# Hi, I'm M Yoharudran Atsilia 
 
 Integrated M.Tech Software Engineering student at **VIT Chennai**, focused on **Full-Stack Engineering**, **Cloud Computing**, **Distributed Systems**, and **Applied AI/ML**.
 
